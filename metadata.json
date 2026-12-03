@@ -1,0 +1,6 @@
+{
+  "name": "NOKOHUB",
+  "description": "Marketplace layanan digital modern untuk pengujian SMS resmi, API verifikasi terotorisasi, dan inventaris layanan digital berbasis saldo IDR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
